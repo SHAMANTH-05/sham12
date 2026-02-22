@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Grocery Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🛒 Fresh Grocery Store</h1>
+            <p class="tagline">Fresh Groceries & Vegetables Delivered to Your Door</p>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search products...">
+                    <button onclick="searchProducts()">Search</button>
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" onclick="filterCategory('all')">All</button>
+                    <button class="filter-btn" onclick="filterCategory('vegetables')">Vegetables</button>
+                    <button class="filter-btn" onclick="filterCategory('fruits')">Fruits</button>
+                    <button class="filter-btn" onclick="filterCategory('dairy')">Dairy</button>
+                    <button class="filter-btn" onclick="filterCategory('grains')">Grains</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <div class="cart-summary">
+                <p>Cart Items: <span id="cartCount">0</span> | Total: $<span id="cartTotal">0.00</span></p>
+                <button onclick="viewCart()">View Cart</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Fresh Grocery Store. All rights reserved.</p>
+            <p>Free delivery on orders over $50 | Fresh guarantee or money back</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
